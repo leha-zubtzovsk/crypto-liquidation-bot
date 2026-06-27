@@ -1,3 +1,3 @@
 # crypto-liquidation
 
-Crypto Liquidation Bot is a command-line utility for crypto liquidation 
+Crypto Liquidation Bot is a command-line utility for crypto liquidation bot workflows,
