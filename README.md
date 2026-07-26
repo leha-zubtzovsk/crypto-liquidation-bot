@@ -6,4 +6,5 @@ runs deterministic, inspectable, and easy to script.
 
 ## Download
 
-[Latest 
+[Latest release](../../releases/latest)
+
