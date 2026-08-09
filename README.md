@@ -8,4 +8,4 @@ runs deterministic, inspectable, and easy to script.
 
 [Latest release](../../releases/latest)
 
-Runs on Windows x64, macOS Universal, 
+Runs on Windows x64, macOS Universal, and Linux 
