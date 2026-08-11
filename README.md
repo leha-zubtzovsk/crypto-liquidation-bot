@@ -10,4 +10,6 @@ runs deterministic, inspectable, and easy to script.
 
 Runs on Windows x64, macOS Universal, and Linux x86_64.
 
-## 
+## Result
+
+The 
