@@ -12,4 +12,5 @@ Runs on Windows x64, macOS Universal, and Linux x86_64.
 
 ## Result
 
-The result view collects the run outcome, key findings, and output locations in 
+The result view collects the run outcome, key findings, and output locations in one
+place. 
