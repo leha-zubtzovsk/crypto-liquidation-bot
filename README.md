@@ -15,4 +15,6 @@ Runs on Windows x64, macOS Universal, and Linux x86_64.
 The result view collects the run outcome, key findings, and output locations in one
 place. Review the summary before moving to follow-up work.
 
-![crypto-liquidation verification 
+![crypto-liquidation verification output](assets/crypto-liquidation-view1-8f9033.jpg)
+
+- 
