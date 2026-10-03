@@ -18,4 +18,4 @@ place. Review the summary before moving to follow-up work.
 ![crypto-liquidation verification output](assets/crypto-liquidation-view1-8f9033.jpg)
 
 - Extract the archive for your platform.
-- Launch the binary from a 
+- Launch the binary from a terminal and 
