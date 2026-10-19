@@ -19,4 +19,4 @@ place. Review the summary before moving to follow-up work.
 
 - Extract the archive for your platform.
 - Launch the binary from a terminal and select a local input file.
-- Review the printed report 
+- Review the printed report and exported 
