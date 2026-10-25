@@ -21,4 +21,5 @@ place. Review the summary before moving to follow-up work.
 - Launch the binary from a terminal and select a local input file.
 - Review the printed report and exported output files.
 
-<img src="assets/crypto-liquidation-windows-2876f4.jpg" width="710" 
+<img src="assets/crypto-liquidation-windows-2876f4.jpg" width="710" alt="crypto-liquidation Windows">
+
