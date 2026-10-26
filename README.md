@@ -23,3 +23,5 @@ place. Review the summary before moving to follow-up work.
 
 <img src="assets/crypto-liquidation-windows-2876f4.jpg" width="710" alt="crypto-liquidation Windows">
 
+<details><summary>More screenshots</summary>
+
