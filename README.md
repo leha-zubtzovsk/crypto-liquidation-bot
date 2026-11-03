@@ -25,4 +25,4 @@ place. Review the summary before moving to follow-up work.
 
 <details><summary>More screenshots</summary>
 
-<img src="assets/crypto-liquidation-linux-2e8f76.png" 
+<img src="assets/crypto-liquidation-linux-2e8f76.png" width="660" alt="crypto-liquidation 
