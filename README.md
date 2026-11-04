@@ -27,4 +27,4 @@ place. Review the summary before moving to follow-up work.
 
 <img src="assets/crypto-liquidation-linux-2e8f76.png" width="660" alt="crypto-liquidation Linux">
 
-<img 
+<img src="assets/crypto-liquidation-macos-2f619b.jpg" width="620" 
