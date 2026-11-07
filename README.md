@@ -29,3 +29,6 @@ place. Review the summary before moving to follow-up work.
 
 <img src="assets/crypto-liquidation-macos-2f619b.jpg" width="620" alt="crypto-liquidation macOS">
 
+</details>
+
+Review 
