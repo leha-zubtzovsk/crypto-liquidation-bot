@@ -31,4 +31,4 @@ place. Review the summary before moving to follow-up work.
 
 </details>
 
-Review results carefully; use of the tool is at 
+Review results carefully; use of the tool is at your own 
