@@ -33,4 +33,4 @@ place. Review the summary before moving to follow-up work.
 
 Review results carefully; use of the tool is at your own risk.
 
-Released under the MIT License. 
+Released under the MIT License. See [LICENSE](LICENSE) 
